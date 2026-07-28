@@ -1,87 +1,93 @@
 <div align="center">
-
-  <a href="https://coralorbit.studio/">
-    <img src="https://www.image2url.com/r2/default/images/1783365243614-9b616bd1-bbe0-4153-afa8-acb628ab10b9.webp" alt="Coral Orbit Studio" width="100%" />
-  </a>
-
-  <h1 align="center">Hey, I'm Tavia <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
-
-  <a href="https://coralorbit.studio/">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=22&duration=3000&pause=1000&color=FF6F7D&center=true&vCenter=true&width=650&lines=Founder+of+Coral+Orbit+Studio;Design+made+to+never+fade;Island-grown+digital+products;Handmade+on+open+terminals" alt="Typing SVG" />
-  </a>
-
-  <p><i>Growing products the way reefs grow: slowly, brightly, on purpose.</i></p>
-
-  <br />
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=2000&color=38BDF8&center=true&vCenter=true&width=800&lines=MISSION+BOARD+%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F;MISSION+BOARD+ONLINE..." alt="MISSION BOARD" />
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%">
+      <div align="left">
+        <h3 style="color: #38BDF8;">MISSION INFO</h3>
+        <img src="./assets/planet-blue.svg" width="60" align="left" />
+        <br/>
+        <b>FOUNDER OF CORAL ORBIT STUDIO</b><br/>
+        <i style="color: #38BDF8;">DESIGN ENGINEER</i><br/><br/>
+        <p>I build products that outlast the trend cycle, focusing on clean code, organized structure, and intuitive interfaces. Growing products the way reefs grow: slowly, brightly, on purpose.</p>
+        <br/>
+        <table>
+          <tr>
+            <td width="50%">
+              <i style="color: #38BDF8;">TARGET SYSTEM</i><br/>
+              <b>Web & Native Mobile</b>
+            </td>
+            <td width="50%">
+              <i style="color: #38BDF8;">TARGET BASE</i><br/>
+              <b>Earth (Sol-3)</b>
+            </td>
+          </tr>
+        </table>
+        <br/>
+        <code><span style="color: #38BDF8;">REWARD</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; +9,500 RESEARCH PTS</code>
+      </div>
+    </td>
+    <td valign="top" width="50%">
+      <div align="left">
+        <h3 style="color: #38BDF8;">AVAILABLE MISSIONS</h3>
+        <i style="color: #38BDF8;">MISSION NAME</i> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i style="color: #38BDF8;">REWARD</i><br/>
+        <hr/>
+        <a href="https://coralorbit.studio">
+          <img src="./assets/rocket-launch-blue.svg" width="20" align="left" /> 
+          <b style="color: #38BDF8;">&nbsp; EXPLORE CORAL ORBIT STUDIO</b>
+        </a> 
+        &nbsp;&nbsp;&nbsp;&nbsp; +9,500 RESEARCH PTS<br/>
+        <hr/>
+        <a href="https://coralorbitstudio.gumroad.com/">
+          <img src="./assets/shopping-cart-blue.svg" width="20" align="left" /> 
+          <b style="color: #38BDF8;">&nbsp; SURVEY "THE REEF" PRODUCTS</b>
+        </a> 
+        &nbsp;&nbsp;&nbsp; +13,000 RESEARCH PTS<br/>
+        <hr/>
+        <a href="https://github.com/taviagilbert">
+          <img src="./assets/code-blue.svg" width="20" align="left" /> 
+          <b style="color: #38BDF8;">&nbsp; ACQUIRE NEW STACK KNOWLEDGE</b>
+        </a> 
+        &nbsp; +8,000 RESEARCH PTS<br/>
+        <hr/>
+        <a href="https://linktr.ee/coralorbitstudio">
+          <img src="./assets/address-book-blue.svg" width="20" align="left" /> 
+          <b style="color: #38BDF8;">&nbsp; INITIATE CONTACT (LINKS)</b>
+        </a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; +5,000 RESEARCH PTS<br/>
+        <br/>
+      </div>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <h3>About Me & The Studio</h3>
-  <p>
-    I'm a Design Engineer based in the UK (originally from the <b>British Virgin Islands</b>), and the founder of <b><a href="https://coralorbit.studio/">Coral Orbit Studio</a></b>.<br/>
-    I build products that outlast the trend cycle, focusing on clean code, organized structure, and intuitive interfaces.
-  </p>
-  <p>
-    🔭 Currently building: <b><a href="https://coralorbitstudio.gumroad.com/">The Reef (Products)</a></b><br/>
-    🌍 Base: <b>UK / BVI / USA (ET)</b><br/>
-    🎓 Studying: <b>BA (Hons) Business Management</b><br/>
-  </p>
+<div align="right">
+  <code>ACCEPT (A) &nbsp;&nbsp; EXIT (B)</code>
 </div>
 
----
+<br/>
 
-<div align="center">
+<h3 align="center" style="color: #38BDF8;">❖ SYS_STACK (WIDGETS)</h3>
 
-  <h3>🛠️ The Studio Stack</h3>
-
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Tailwind_CSS-3FE0CE?style=for-the-badge&logo=tailwindcss&logoColor=black" />
-    <img src="https://img.shields.io/badge/React-FF6F7D?style=for-the-badge&logo=react&logoColor=black" />
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Node.js-FF6F7D?style=for-the-badge&logo=nodedotjs&logoColor=black" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" />
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Figma-3FE0CE?style=for-the-badge&logo=figma&logoColor=black" />
-    <img src="https://img.shields.io/badge/Flutter-8B7BFF?style=for-the-badge&logo=flutter&logoColor=white" />
-    <img src="https://img.shields.io/badge/WordPress-FFA3B5?style=for-the-badge&logo=wordpress&logoColor=black" />
-    <img src="https://img.shields.io/badge/Shopify-96BF48?style=for-the-badge&logo=shopify&logoColor=white" />
-  </p>
-
-  <br/>
-
-  <h3>⚓️ Let's Connect</h3>
-
-  <p>
-    <a href="https://coralorbit.studio">
-      <img src="https://img.shields.io/badge/Studio-0D1220?style=for-the-badge&logo=firefoxbrowser&logoColor=3FE0CE" />
-    </a>
-    &nbsp;
-    <a href="https://linktr.ee/coralorbitstudio">
-      <img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" />
-    </a>
-    &nbsp;
-    <a href="https://coralorbitstudio.gumroad.com/">
-      <img src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" />
-    </a>
-  </p>
-
-  <br />
-
-  <p><i>Follow the Signal. ( > ᴗ < )</i></p>
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-0c192c?style=for-the-badge&logo=html5&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/CSS3-0c192c?style=for-the-badge&logo=css&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/JavaScript-0c192c?style=for-the-badge&logo=javascript&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/TypeScript-0c192c?style=for-the-badge&logo=typescript&logoColor=38BDF8" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-0c192c?style=for-the-badge&logo=flutter&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Next.js-0c192c?style=for-the-badge&logo=next.js&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Node.js-0c192c?style=for-the-badge&logo=node.js&logoColor=38BDF8" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-0c192c?style=for-the-badge&logo=php&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Laravel-0c192c?style=for-the-badge&logo=laravel&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/WordPress-0c192c?style=for-the-badge&logo=wordpress&logoColor=38BDF8" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-0c192c?style=for-the-badge&logo=mysql&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0c192c?style=for-the-badge&logo=postgresql&logoColor=38BDF8" />
+</p>
